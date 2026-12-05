@@ -12,7 +12,7 @@ Ember currently spans four connected parts. The proposed 27B-to-Ember transforma
 
 - **Ember 27B A3B.** A sparse unified text-image-audio decoder targeting a 1 million token context window and a 3.27B active-parameter budget per token. The stock 27B layer stack runs today at full dense parameters per token, and active-parameter routing remains an open hypothesis.
 - **The transplant research.** Studying how to transfer learned capability into an open-weight recipient without losing existing capabilities. The goal isn't to make Ember 27B a Qwen specific recipient, but more of a universal recipient. A working paper draft states the design and claims no result yet, and no transplant harness is in this repository.
-- **Ember, the agent.** Moving from human-guided experiments toward a local loop where Ember proposes runs, checks receipts against frozen bars, and updates records. Today the owner and the AI agents the owner directs still run most of the loop steps.
+- **Ember, the agent.** Moving from human-guided experiments toward a local loop where Ember proposes runs, checks receipts against frozen bars, and updates records. Today I and the AI agents I direct still run most of the loop steps.
 - **Ember Studio.** A native desktop research environment built around visual and spatial inspection, paired with the ember-lab daemon ([wordingone/ember-studio](https://github.com/wordingone/ember-studio), preview, no release published yet, application source not in this repository).
 
 ## History
@@ -64,7 +64,7 @@ Start with the [first-reader guide](docs/domains/governance/guides/START-HERE.md
 
 Python dependency authority: manifests/python-environment-v1.json.
 
-Installation authorities are separate: Python uses [`manifests/python-environment-v1.json`](manifests/python-environment-v1.json), the ember-lab daemon comes from released builds on [wordingone/ember-studio](https://github.com/wordingone/ember-studio/releases) (its source is private, so no Rust build lives here), and `ember-cli` uses [`src/ember/infrastructure/tools/ember-cli/src/package.json`](src/ember/infrastructure/tools/ember-cli/src/package.json). Install the measured direct Python environment from the repository root:
+Separate runtime tooling: the ember-lab daemon comes from released builds on [wordingone/ember-studio](https://github.com/wordingone/ember-studio/releases) (its source is private, so no Rust build lives here), and `ember-cli` uses [`src/ember/infrastructure/tools/ember-cli/src/package.json`](src/ember/infrastructure/tools/ember-cli/src/package.json). Install the measured direct Python environment from the repository root:
 
 ```text
 python src/ember/infrastructure/tools/ember-restart-3b/python_environment.py install --receipt state\receipts\python-environment-install-v1.json

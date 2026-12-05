@@ -1,7 +1,7 @@
 {
   "schema_version": "ember-authority-supersession-crosswalk-v1",
   "repository": "wordingone/ember",
-  "source_commit": "03b90bd550bdd4d3805d26ebfdd4f036049d42e7",
+  "source_commit": "860b7670072c109ea24480e24dc75a70eb21801c",
   "current_authority": {
     "matrix_path": "docs/domains/governance/authority/ember-authority-matrix.md",
     "matrix_sha256": "4032a7c488b1ac495fdddfb3aa439c9b94ee62d1a7f429d1eb684fedf6080b25",
@@ -203,7 +203,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         }
       ]
     },
@@ -231,7 +231,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         },
         {
           "path": "docs/domains/governance/spec/publishability-adjudication-v1.md",
@@ -2410,7 +2410,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         },
         {
           "path": "docs/domains/governance/spec/publishability-adjudication-v1.md",
@@ -2435,7 +2435,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         },
         {
           "path": "docs/domains/governance/spec/publishability-adjudication-v1.md",
@@ -2460,7 +2460,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         },
         {
           "path": "docs/domains/governance/spec/publishability-adjudication-v1.md",
@@ -2485,7 +2485,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         },
         {
           "path": "docs/domains/governance/spec/publishability-adjudication-v1.md",
@@ -2510,7 +2510,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         },
         {
           "path": "docs/domains/governance/spec/publishability-adjudication-v1.md",
@@ -2535,7 +2535,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         },
         {
           "path": "docs/domains/governance/spec/publishability-adjudication-v1.md",
@@ -2560,7 +2560,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         },
         {
           "path": "docs/domains/governance/spec/publishability-adjudication-v1.md",
@@ -2585,7 +2585,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         },
         {
           "path": "docs/domains/governance/spec/publishability-adjudication-v1.md",
@@ -2610,7 +2610,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         },
         {
           "path": "docs/domains/governance/spec/publishability-adjudication-v1.md",
@@ -2635,7 +2635,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         },
         {
           "path": "docs/domains/governance/spec/publishability-adjudication-v1.md",
@@ -2660,7 +2660,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         },
         {
           "path": "docs/domains/governance/spec/publishability-adjudication-v1.md",
@@ -2685,7 +2685,7 @@
         },
         {
           "path": "docs/domains/governance/authority/GOAL.md",
-          "sha256": "be75ba631a33abef986006ff9025985a7bfe69a0b00faef04a928b94fd230e83"
+          "sha256": "8a4af986f92e934da5a8f0c503ced4b56984a2180560278ffd50ed95632ef129"
         },
         {
           "path": "docs/domains/governance/spec/publishability-adjudication-v1.md",
@@ -5224,5 +5224,5 @@
       "completion_credit": false
     }
   ],
-  "crosswalk_sha256": "055ec44d28a8b8a50a019f005b19a045dcf5d2c94410b42b5f1db5c5717c3f24"
+  "crosswalk_sha256": "374ff89523f6c93d42752a370d65603af881d890dd50874a1b9082714d4397fb"
 }
