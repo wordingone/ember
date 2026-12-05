@@ -8,16 +8,23 @@ I've also earnestly been reading research papers, trying to understand software,
 
 ## What Ember is now
 
-Ember currently spans four connected parts. The proposed 27B-to-Ember transformation is a research and engineering pathway, not an already demonstrated capability.
+Ember is four things. The first two are research. The proposed 27B-to-Ember transformation is a research and engineering pathway, not an already demonstrated capability.
 
-- **Ember 27B A3B.** A sparse unified text-image-audio decoder targeting a 1 million token context window and a 3.27B active-parameter budget per token. The stock 27B layer stack runs today at full dense parameters per token, and active-parameter routing remains an open hypothesis.
-- **The transplant research.** Studying how to transfer learned capability into an open-weight recipient without losing existing capabilities. The goal isn't to make Ember 27B a Qwen specific recipient, but more of a universal recipient. A working paper draft states the design and claims no result yet, and no transplant harness is in this repository.
-- **Ember, the agent.** Moving from human-guided experiments toward a local loop where Ember proposes runs, checks receipts against frozen bars, and updates records. Today I and the AI agents I direct still run most of the loop steps.
-- **Ember Studio.** A native desktop research environment built around visual and spatial inspection, paired with the ember-lab daemon ([wordingone/ember-studio](https://github.com/wordingone/ember-studio), preview, no release published yet, application source not in this repository).
+**Ember 27B A3B.** Ember 27B can't be built just to allow for the current Qwen 27B transplant. What happens when newer open source models are released? Ember 27B A3B needs to be 1 million context window, so that design of that Ember must consider that. It's not just the personal module being replaceable. The target is a sparse unified text-image-audio decoder with a 3.27B active-parameter budget per token. Today the stock 27B layer stack and vision encoder run dense at 27.45B parameters per token with no audio path yet, and active-parameter routing remains an open hypothesis.
+
+**The transplant research.** The goal isn't one time success or even multiple time success, it's doing enough varied experiments to understand the underlying methods in which how to do it successfully every time, no matter the variable. The goal isn't to make Ember 27B a Qwen specific recipient, but more of a universal recipient. And then the transplants should happen without ever destroying those weights. It wasn't, get better at addition, it was literally getting better at math as a whole. The paper is a working draft that claims no result, and no transplant harness is in this repository.
+
+**Ember, the agent.** The goal is a local loop drivable by Ember itself, proposing runs, checking receipts against frozen bars, and updating records. Today I and the AI agents I direct still run most of the loop steps.
+
+**Ember Studio.** A native desktop research environment built around visual and spatial inspection, paired with the ember-lab daemon ([wordingone/ember-studio](https://github.com/wordingone/ember-studio), preview, no release published yet, application source not in this repository).
+
+## How the research is run
+
+Don't define a method then figure out the outcome. Define the outcome then figure out the method.
 
 ## History
 
-Ember began as my attempt to train a 3 billion parameter foundation model from scratch on a single consumer GPU. It did not become a capable model. We will not be training the 3B Ember model anymore. Earlier 3B checkpoints, receipts and ledgers stay here as an archive.
+Ember began as my attempt to train a 3 billion parameter foundation model from scratch on a single consumer GPU. It did not become a capable model. We will not be training the 3B Ember model anymore. Earlier Ember was a 3B model trained from scratch on this one GPU, and its checkpoints, receipts and ledgers stay here as an archive.
 
 ## Status
 
@@ -60,11 +67,11 @@ The [verification guide](docs/guides/VERIFY.md) documents expected outputs and t
 
 ## Inspect or install
 
-Start with the [first-reader guide](docs/domains/governance/guides/START-HERE.md). On Windows, `tools/launchers/Ember.cmd` is the operator entry.
+To inspect Ember, start at this repository-root README and continue through the [canonical `docs/domains/governance/guides/START-HERE.md` page](docs/domains/governance/guides/START-HERE.md). On Windows, `tools/launchers/Ember.cmd` is the operator entry.
 
 Python dependency authority: manifests/python-environment-v1.json.
 
-Separate runtime tooling: the ember-lab daemon comes from released builds on [wordingone/ember-studio](https://github.com/wordingone/ember-studio/releases) (its source is private, so no Rust build lives here), and `ember-cli` uses [`src/ember/infrastructure/tools/ember-cli/src/package.json`](src/ember/infrastructure/tools/ember-cli/src/package.json). Install the measured direct Python environment from the repository root:
+Installation authorities are distinct: Python uses [`manifests/python-environment-v1.json`](manifests/python-environment-v1.json), the ember-lab daemon is installed from the released build on [wordingone/ember-studio](https://github.com/wordingone/ember-studio/releases) once one is published (none is yet, and its source is private), and `ember-cli` uses [`src/ember/infrastructure/tools/ember-cli/src/package.json`](src/ember/infrastructure/tools/ember-cli/src/package.json). Install the measured direct Python environment from the repository root:
 
 ```text
 python src/ember/infrastructure/tools/ember-restart-3b/python_environment.py install --receipt state\receipts\python-environment-install-v1.json
